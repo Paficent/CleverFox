@@ -1,0 +1,15 @@
+output
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+.ropeproject
+
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
